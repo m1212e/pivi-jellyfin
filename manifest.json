@@ -1,0 +1,16 @@
+{
+	"id": "jellyfin",
+	"name": "Jellyfin",
+	"version": "0.1.0",
+	"description": "Browse and watch your Jellyfin media server on the TV",
+	"protocol": 2,
+	"features": ["dashboard", "screen", "playback"],
+	"permissions": ["network", "storage"],
+	"network": {
+		"domains": ["jellyfin.example.com"]
+	},
+	"entryScreenId": "browse",
+	"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" rx=\"10\" fill=\"#AA5CC3\"/><path d=\"M14 24c0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-10 10c-2.8 0-5.3-1.1-7.1-3l3.5-3.5c.9 1 2.2 1.5 3.6 1.5 2.8 0 5-2.2 5-5s-2.2-5-5-5c-1.4 0-2.7.6-3.6 1.5L14 24z\" fill=\"#FFFFFF\"/></svg>",
+	"primaryColor": "#aa5cc3",
+	"secondaryColor": "#101010"
+}
